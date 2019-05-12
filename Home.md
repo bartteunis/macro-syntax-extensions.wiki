@@ -2,7 +2,9 @@ Welcome to the macro-syntax-extensions wiki!
 
 # Usage
 
-## Defining methods
+## Methods
+
+### Defining methods
 ```
 functions
 
@@ -28,10 +30,17 @@ functions
 end_functions
 ```
 
-## Calling methods
+### Calling methods
 ```
 var return_val;
 with(instance_or_object_id_here) {
     return_val = exec(func1,par1_value,par2_value);
 }
+```
+
+## foreach loop
+
+### Syntax
+```
+
 ```
