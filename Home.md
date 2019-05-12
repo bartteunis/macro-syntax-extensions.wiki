@@ -6,6 +6,7 @@ Welcome to the macro-syntax-extensions wiki!
 ```
 functions
 
+    // Member function using named parameters
     func func1 as {
         params
             param par1
@@ -14,6 +15,11 @@ functions
         
         // Code goes here...
         
+    }
+    
+    // Member function using 'built-int' args array
+    func func2 as {
+        return args;
     }
 
 end_functions
