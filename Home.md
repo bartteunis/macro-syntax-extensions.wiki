@@ -14,12 +14,14 @@ functions
         end_params
         
         // Code goes here...
+        var result = par1 + par2;
         
+        // Return using ret macro 'keyword'
+        ret result;
     }
     
     // Member function using 'built-int' args array
     func func2 as {
-        // Return using ret macro 'keyword'
         ret args;
     }
 
