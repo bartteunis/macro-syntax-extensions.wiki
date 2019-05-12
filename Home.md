@@ -19,7 +19,8 @@ functions
     
     // Member function using 'built-int' args array
     func func2 as {
-        return args;
+        // Return using ret macro 'keyword'
+        ret args;
     }
 
 end_functions
