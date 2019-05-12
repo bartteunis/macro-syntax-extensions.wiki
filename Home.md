@@ -30,7 +30,8 @@ end_functions
 
 ## Calling methods
 ```
+var return_val;
 with(instance_or_object_id_here) {
-    exec(func1,par1_value,par2_value);
+    return_val = exec(func1,par1_value,par2_value);
 }
 ```
