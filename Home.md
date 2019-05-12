@@ -2,7 +2,7 @@ Welcome to the macro-syntax-extensions wiki!
 
 # Usage
 
-## Methods
+## Instance methods
 
 ### Defining methods
 ```
@@ -38,7 +38,7 @@ with(instance_or_object_id_here) {
 }
 ```
 
-## foreach loop
+## Data structure foreach loop
 
 ### Syntax
 ```
