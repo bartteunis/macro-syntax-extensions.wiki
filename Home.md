@@ -22,7 +22,7 @@ functions
         ret result;
     }
     
-    // Member function using 'built-int' args array
+    // Member function using 'built-in' args array
     func func2 as {
         ret args;
     }
