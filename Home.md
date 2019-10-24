@@ -42,7 +42,20 @@ with(instance_or_object_id_here) {
 
 ### Syntax
 ```
+// ds_list
+foreach lst_values as_list res loop {
+    
+}
 
+// ds_map
+foreach map_values as_map res loop {
+
+}
+
+// ds_grid
+foreach grd_data as_grid res loop {
+    
+}
 ```
 
 ## l-value macros
