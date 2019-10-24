@@ -44,3 +44,12 @@ with(instance_or_object_id_here) {
 ```
 
 ```
+
+## l-value macros
+### Syntax
+```
+object.some_variable = "value";
+```
+The ```object``` macro assigns a variable to all instances of the current object index.
+
+It does not work in with statements. There, you should still use ```object_index```.
