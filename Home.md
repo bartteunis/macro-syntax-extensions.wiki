@@ -73,4 +73,6 @@ It does not work in with statements. There, you should still use ```object_index
 ins = instance_create_depth(pos, 0, obj_object);   // pos macro
 ins = point_distance(pos, x2, y2);    // pos macro
 pos_array = [pos];    // Convert to array by adding square brackets
+
+my_location = [phy_position];    // Easy array assignment
 ```
