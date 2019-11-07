@@ -66,3 +66,10 @@ object.some_variable = "value";
 The ```object``` macro assigns a variable to all instances of the current object index.
 
 It does not work in with statements. There, you should still use ```object_index```.
+
+## Shortened function arguments
+### Syntax
+```
+ins = instance_create_depth(pos, 0, obj_object);   // pos macro
+ins = point_distance(pos, x2, y2);    // pos macro
+```
