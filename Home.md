@@ -38,6 +38,30 @@ with(instance_or_object_id_here) {
 }
 ```
 
+## Prototype objects
+### Syntax
+```
+def Object prototype {
+    b = 0;
+    c = 38;
+    d = "meh";
+
+    l = list();
+
+    bah = buffer(
+        0x00,0x01,0x02,0x03,
+        0x04,0x05,0x06,0x07
+    );
+}
+
+def AnotherObject prototype {
+    // Definition of member variables
+    z = 78;
+}
+
+a = new(Object);
+```
+
 ## Data structure foreach loop
 
 ### Syntax
@@ -60,6 +84,7 @@ foreach grd_data as_grid res loop {
 
 ## l-value macros
 ### Syntax
+#### object
 ```
 object.some_variable = "value";
 ```
@@ -67,12 +92,17 @@ The ```object``` macro assigns a variable to all instances of the current object
 
 It does not work in with statements. There, you should still use ```object_index```.
 
+#### nearest
+```
+nearest.some_variable = "value";
+```
+The ```nearest``` macro assigns a variable to the nearest instance.
 ## Shortened function arguments
 ### Syntax
 ```
 ins = instance_create_depth(pos, 0, obj_object);   // pos macro
-ins = point_distance(pos, x2, y2);    // pos macro
-pos_array = [pos];    // Convert to array by adding square brackets
+ins = point_distance(pos, x2, y2);                 // pos macro
+pos_array = [pos];                                 // Convert to array by adding square brackets
 
-my_location = [phy_position];    // Easy array assignment
+my_location = [phy_position];                      // Easy array assignment
 ```
